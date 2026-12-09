@@ -1,0 +1,13 @@
+# Compiled programs
+*.exe
+*.out
+hotel
+
+# Runtime data (may contain guest information)
+hotel_data.txt
+
+# IDE / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
