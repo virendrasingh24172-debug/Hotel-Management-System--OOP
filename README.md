@@ -66,4 +66,4 @@ The program creates `hotel_data.txt` in the current working directory to save ro
 
 ## Author
 
-Add your name, roll number, college, and subject here before submission.
+virendrasingh Chauhan.
